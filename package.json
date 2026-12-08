@@ -21,7 +21,7 @@
   "author": "H-DNA",
   "license": "MIT",
   "type": "module",
-  "packageManager": "pnpm@10.26.1",
+  "packageManager": "pnpm@12.9.0",
   "pnpm": {
     "overrides": {
       "@vitest/browser": "^4.1.11",
