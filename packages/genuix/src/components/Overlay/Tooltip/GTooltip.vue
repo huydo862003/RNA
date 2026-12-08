@@ -14,7 +14,7 @@
     :triggers="triggers"
     :popper-triggers="['hover']"
     :popper-class="`tooltip-popper ${popperClass}`"
-    :container="popperContainer ?? 'body'"
+    :container="(popperContainer ?? 'body') as any"
     no-auto-focus
     @show="handleShow"
     @apply-show="handleApplyShow"

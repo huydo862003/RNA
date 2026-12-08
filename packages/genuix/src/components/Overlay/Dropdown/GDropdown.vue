@@ -14,7 +14,7 @@
       show: showDelay,
       hide: hideDelay,
     }"
-    :container="popperContainer ?? 'body'"
+    :container="(popperContainer ?? 'body') as any"
     no-auto-focus
     @show="handleShow"
     @apply-show="handleApplyShow"
